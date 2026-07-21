@@ -184,8 +184,3 @@ export const generateStoryWithLLM = async (selections) => {
   // Pour l'instant, utiliser le mock
   return generateStory(selections);
 };
-
-export default {
-  generateStory,
-  generateStoryWithLLM
-};
