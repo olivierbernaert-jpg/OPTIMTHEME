@@ -1,0 +1,64 @@
+/* Styles pour les lignes d'axe */
+
+.axis-row {
+  background-color: var(--text-primary);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-lg);
+  border: 2px solid var(--secondary-bg);
+}
+
+.axis-row__header {
+  margin-bottom: var(--spacing-md);
+}
+
+.axis-row__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--secondary-bg);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-xs);
+}
+
+.axis-row__description {
+  font-size: 0.875rem;
+  color: rgba(107, 32, 43, 0.7);
+  font-style: italic;
+}
+
+.axis-row__pictos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.axis-row__footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid rgba(107, 32, 43, 0.2);
+}
+
+/* Animation pour l'apparition */
+.axis-row {
+  animation: slideIn 0.4s ease-out;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .axis-row {
+    padding: var(--spacing-lg);
+  }
+  
+  .axis-row__title {
+    font-size: 1.25rem;
+  }
+  
+  .axis-row__pictos {
+    gap: var(--spacing-md);
+  }
+}

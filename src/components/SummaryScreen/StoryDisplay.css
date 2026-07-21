@@ -1,0 +1,99 @@
+/* Styles pour l'affichage de l'histoire */
+
+.story-display {
+  width: 100%;
+  background-color: var(--text-primary);
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-lg);
+  border: 2px solid var(--secondary-bg);
+}
+
+.story-display__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid rgba(107, 32, 43, 0.2);
+}
+
+.story-display__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--secondary-bg);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.story-display__content {
+  min-height: 200px;
+  padding: var(--spacing-md);
+  background-color: rgba(136, 176, 50, 0.1);
+  border-radius: var(--border-radius-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.story-display__text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+.story-display__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 150px;
+  color: var(--text-secondary);
+}
+
+.story-display__error {
+  color: #ff0000;
+  text-align: center;
+  padding: var(--spacing-md);
+  background-color: rgba(255, 0, 0, 0.1);
+  border-radius: var(--border-radius-sm);
+}
+
+.story-display__actions {
+  display: flex;
+  justify-content: center;
+}
+
+/* Spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(107, 32, 43, 0.2);
+  border-top-color: var(--secondary-bg);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: var(--spacing-md);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .story-display {
+    padding: var(--spacing-xl);
+  }
+  
+  .story-display__title {
+    font-size: 1.5rem;
+  }
+  
+  .story-display__text {
+    font-size: 1.1rem;
+  }
+  
+  .story-display__content {
+    min-height: 250px;
+  }
+}
